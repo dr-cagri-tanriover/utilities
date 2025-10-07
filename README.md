@@ -7,3 +7,7 @@ This is my repository of useful utility functions. These can be used as ingredie
 
 ### page_checker.url_valid()   
 Checks whether a provided url is valid or invalid. While URL response codes within the [200,400) range are indicated as valid (i.e. return value is True), all other conditions are treated as invalid (i.e., return value False) including any URL timeout greater the 5 seconds (by default)   
+
+### page_checker.multi_url_validation()   
+Checks whether a list of provided urls are valid or invalid. Function returns the list of the valid URLs only. This function calls page_checker.url_valid() internally.
+

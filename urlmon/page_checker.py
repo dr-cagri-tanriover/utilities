@@ -1,5 +1,6 @@
 
 import requests
+from typing import List
 
 def url_valid(url: str, timeout: int=5) -> bool:
     '''
@@ -23,3 +24,11 @@ def url_valid(url: str, timeout: int=5) -> bool:
     except requests.exceptions.ConnectionError:
         return False # Connections errors (albeit temporary) treated as invalid to be safe
 
+
+def multi_url_validation(url: List[str]) -> List[str]:
+    '''
+    Validate a list of URLs and return only the valid ones.
+    '''
+
+    valid_urls = [u for u in url if url_valid(u)]
+    return valid_urls
