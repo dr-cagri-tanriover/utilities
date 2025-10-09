@@ -40,7 +40,7 @@ def test_multi_url_validity():
     full_list = invalid_urls + valid_urls
 
     # Call the function under test and capture its output
-    result = urlmon.page_checker.multi_url_validation({"candidate_urls": full_list})  # Wrapping full_list in a dictionary as expected by the function
+    result = urlmon.page_checker.multi_url_validation({"candidate_url": full_list})  # Wrapping full_list in a dictionary as expected by the function
 
     # Compare result["validated_urls"] to valid_urls[] and report whether they match
     assert set(result["validated_urls"]) == set(valid_urls), "The multi_url_validation function did not return the expected valid URLs."

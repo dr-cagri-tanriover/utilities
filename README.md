@@ -11,3 +11,8 @@ Checks whether a provided url is valid or invalid. While URL response codes with
 ### page_checker.multi_url_validation()   
 Checks whether a list of provided urls are valid or invalid. Function returns the list of the valid URLs only. This function calls page_checker.url_valid() internally.
 
+## Package - dectools
+**Summary:** This package includes decorators to help with testing as well as various utility functions.
+
+### decors.assert_notifier()   
+It displays the name of the function when an assertion in that function fails. It also reprints the assertion error function to the user. This decorator can be used with any function that has assertion in it.
